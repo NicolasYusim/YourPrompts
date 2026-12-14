@@ -1,0 +1,22 @@
+YourPrompts 1.0.0  /  Press kit
+https://nicolasyusim.github.io/YourPrompts/
+https://github.com/NicolasYusim/YourPrompts/releases/tag/v1.0.0
+
+Short description
+YourPrompts is a desktop library for reusable prompts. Search saved templates, fill in fields offline, then copy the finished text into your chat. The interface supports English, French and Russian.
+
+Suggested post
+One template, two readers. Switch the audience from customers to support staff and see both mentions change. Keep the 80-word limit. Try the sample without installing the desktop app.
+https://nicolasyusim.github.io/YourPrompts/#try
+
+Image description
+A translucent blue folder holds release notes. The same audience appears twice on the page. One edit changes both phrases.
+
+Files and scope
+Launch and vertical are illustrated films with original music. The 5-second loop and 20-second walkthrough are silent. Each has English VTT and SRT captions. Slides 1–5 form a carousel.
+The walkthrough and saved, search, customers and editor images show the interface shipped with YourPrompts in an isolated browser, using sample data. The last frame shows the copied text in a separate blank document. library.webp shows the desktop library. The other screenshots show the website.
+The browser demo does not save a library or call a model. An external chat handles any text you choose to share. Use the release page for the builds, verification instructions and compatibility limits.
+
+Credits
+The font notices cover Manrope and IBM Plex Mono. Application component credits are published separately at https://github.com/NicolasYusim/YourPrompts/blob/main/THIRD_PARTY_LICENSES.txt
+Check publisher terms before redistributing the app or promotional assets.

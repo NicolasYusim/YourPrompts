@@ -1,45 +1,63 @@
-# ![YourPrompts](assets/yourprompts-cover.png)
+# YourPrompts
 
-YourPrompts keeps the prompts you reuse in a searchable library on your computer. Fill in a template offline, then copy the finished text into your usual AI chat. The same template works with a local model.
+**[Try a template][demo]** · [Download 1.0.0][download] · [Watch the app in 20 seconds][walk]
 
-[Download YourPrompts 1.0](#download)
+<a href="https://nicolasyusim.github.io/YourPrompts/#try"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/media/cover.jpg"><img width="100%" src="docs/media/replay.webp" alt="One template, two readers. Change the audience from customers to support staff and both mentions update."></picture></a>
+
+**Reuse last week’s prompt for a new audience.** YourPrompts keeps a searchable template library on your computer. Find a prompt, fill in the fields offline and copy the finished text into any chat or a local model.
 
 ## Try a template
 
-If you write release notes for both customers and support staff, most of the prompt stays the same. Click **New Prompt** and save the wording below.
+[Open Release notes][demo]. Switch **customers** to **support staff**. Both mentions change while the word limit stays at 80.
 
-> Rewrite the notes below for {{audience}}. Keep the update under {{limit}} words.
+> Rewrite these notes for {{audience}} in {{limit}} words. End with one action for {{audience}}.
 
-Open the template. There’s a field for each name in double braces. With `customers` and `80` in those fields, the preview reads “Rewrite the notes below for customers. Keep the update under 80 words.”
-
-Click **Copy Final Text** and paste the prompt above your notes in the chat. For the support version, change the audience and copy it again.
-
-A field can appear more than once. In the “Bug buster” template below, entering `Python` once fills both highlighted spots in the preview.
-
-[![The Bug buster template in YourPrompts. The Code field contains Python, and both uses are highlighted in the prompt preview.](assets/yourprompts-library.webp)](assets/yourprompts-library.webp)
+Choose **Copy final text** and paste the prompt above your notes. The browser sample only fills in text. It makes no model calls and saves no library. If you paste text into an external chat, that service handles what you share.
 
 ## Finding a saved prompt
 
-Keep a folder for each project and tag prompts that have a job in common, such as code review. You can drag folders and tags into the order you prefer. Use the search box to find an older prompt, or star a regular one so it’s always in your favourites.
+In the desktop app, choose **New Prompt**, name it *Release notes*, paste the template and save it. Next week, search for “release”, open the project folder or go to your favourites. Use tags across folders and drag them into the order you prefer.
+
+[![The Release notes template in YourPrompts. One audience field fills two mentions of support staff in the preview.](docs/media/editor.jpg)](docs/media/editor.jpg)
+
+[Browse the library][library] · [See search results](docs/media/search.jpg) · [Compare the customer version](docs/media/customers.jpg) · [See a code review](assets/yourprompts-library.webp)
+
+The walkthrough uses the interface from the released build in an isolated browser with fictional templates. The website demo is a separate, simplified example.
 
 ## Download
 
-- [Download for macOS (.dmg.zip)][mac]. Unzip the download and open `YourPrompts.dmg`.
-- [Download for Windows (.exe.zip)][win]. Unzip the download and open `YourPrompts.exe`.
-- For Linux, save [part 1][linux1] and [part 2][linux2] in the same folder. Open `YourPrompts.7z.001` with 7-Zip. It reads the second part automatically.
+**[YourPrompts 1.0.0 release][release]** · [SHA-256 checksums](docs/SHA256SUMS.txt) · [Build and compatibility notes][download]
 
-The interface is available in English, French and Russian. The first time you open the app, a built-in tour shows you around.
+- **[macOS · Apple silicon][mac]** · 99.6 MB ZIP. Unzip and open `YourPrompts.dmg`. Signing and notarization are unverified.
+- **[Windows · x64][win]** · 70.8 MB ZIP. Unzip to find `YourPrompts.exe`. The installer has no embedded Authenticode signature.
+- **[Linux · ARM64][linux]** · 178.2 MB 7z. Extract once with 7-Zip. Choose the DEB in your package manager or allow the AppImage to run as an executable in file properties and open it.
 
-YourPrompts is built with Electron and React and is part of [AI Workbench][workbench].
+The build information comes from the packages. Installation across platforms remains unverified. Keep OS security checks enabled. The app has a built-in tour and supports English, French and Russian.
 
-If something goes wrong, please include your operating system and the steps that led to it in your [bug report][issues].
+<details>
+<summary>Already have the two Linux parts?</summary>
 
-[Third-party software notices][notices]
+Keep [part 1](Linux/YourPrompts.7z.001) and [part 2](Linux/YourPrompts.7z.002) together and open the first part with 7-Zip. The new release combines the same two parts into one archive.
 
-[mac]: https://raw.githubusercontent.com/NicolasYusim/YourPrompts/refs/heads/main/macOS/YourPrompts.dmg.zip
-[win]: https://raw.githubusercontent.com/NicolasYusim/YourPrompts/refs/heads/main/Windows/YourPrompts.exe.zip
-[linux1]: https://raw.githubusercontent.com/NicolasYusim/YourPrompts/refs/heads/main/Linux/YourPrompts.7z.001
-[linux2]: https://raw.githubusercontent.com/NicolasYusim/YourPrompts/refs/heads/main/Linux/YourPrompts.7z.002
-[workbench]: https://github.com/NicolasYusim/AI-Workbench
+</details>
+
+This repository distributes application builds. [Third-party notices](THIRD_PARTY_LICENSES.txt) describe bundled components and build tools. No separate public redistribution licence for YourPrompts is listed here.
+
+[Report an issue][issues] using a fictional example and the steps to reproduce it. Leave out credentials, private prompts and identifying paths.
+
+---
+
+[AI Workbench][workbench] · [Films, screenshots and captions][media] · [Download the media kit][kit]
+
+[demo]: https://nicolasyusim.github.io/YourPrompts/#try
+[library]: https://nicolasyusim.github.io/YourPrompts/#library
+[download]: https://nicolasyusim.github.io/YourPrompts/#download
+[release]: https://github.com/NicolasYusim/YourPrompts/releases/tag/v1.0.0
+[mac]: https://github.com/NicolasYusim/YourPrompts/releases/download/v1.0.0/YourPrompts-macOS-arm64.zip
+[win]: https://github.com/NicolasYusim/YourPrompts/releases/download/v1.0.0/YourPrompts-Windows-x64.zip
+[linux]: https://github.com/NicolasYusim/YourPrompts/releases/download/v1.0.0/YourPrompts-Linux-arm64.7z
+[walk]: https://nicolasyusim.github.io/YourPrompts/media.html#walkthrough
+[media]: https://nicolasyusim.github.io/YourPrompts/media.html
+[kit]: https://nicolasyusim.github.io/YourPrompts/media/press.zip
 [issues]: https://github.com/NicolasYusim/YourPrompts/issues
-[notices]: https://github.com/NicolasYusim/YourPrompts/blob/main/THIRD_PARTY_LICENSES.txt
+[workbench]: https://nicolasyusim.github.io/AI-Workbench/

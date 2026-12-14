@@ -1,0 +1,20 @@
+1
+00:00:00,000 --> 00:00:04,000
+[Instrumental music]
+Find the saved release notes template.
+
+2
+00:00:04,000 --> 00:00:08,000
+One field mentions customers twice.
+
+3
+00:00:08,000 --> 00:00:12,000
+Switch to support staff in both places.
+
+4
+00:00:12,000 --> 00:00:16,000
+Copy the finished prompt to your chat.
+
+5
+00:00:16,000 --> 00:00:20,000
+Keep a local library with YourPrompts.

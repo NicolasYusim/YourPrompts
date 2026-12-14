@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>YourPrompts · One template. Two readers.</title>
+    <meta
+      name="description"
+      content="Find a saved prompt, fill in its fields offline and copy the result into any chat. Try a sample library before downloading the desktop app."
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta property="og:title" content="YourPrompts · One template. Two readers." />
+    <meta
+      property="og:description"
+      content="Find a saved prompt, fill in its fields offline and copy the result into any chat. Try a sample library before downloading the desktop app."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://nicolasyusim.github.io/YourPrompts/media/social.jpg" />
+    <meta
+      property="og:image:alt"
+      content="A blue folder holds a template with support staff highlighted twice."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="og:url" content="https://nicolasyusim.github.io/YourPrompts/" />
+    <link rel="canonical" href="https://nicolasyusim.github.io/YourPrompts/" />
+    <link rel="icon" href="mark.svg" />
+    <link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="site.css" />
+    <script defer src="art.js"></script>
+    <script defer src="app.js"></script>
+    <script defer src="motion.js"></script>
+  </head>
+  <body>
+    <div class="wrap">
+      <a href="#main" class="skip">Skip to content</a>
+      <header>
+        <a class="brand" href="./"><img src="mark.svg" alt="" />YourPrompts</a>
+        <nav aria-label="Main">
+          <a href="#try">Try it</a><a href="#library">Library</a><a href="media.html">Media kit</a
+          ><a class="button" href="#download">Download ↓</a>
+        </nav>
+      </header>
+      <main id="main">
+        <section class="hero">
+          <div>
+            <div class="tag">Desktop library / YourPrompts 1.0</div>
+            <h1>One template.<br /><span>Two readers.</span></h1>
+            <p class="lead">
+              Find last week’s prompt. Switch the audience from customers to support staff. Copy the updated
+              text into your chat.
+            </p>
+            <div class="actions">
+              <a class="primary button" href="#try">Try a template ↓</a
+              ><a href="media.html" class="button">▷ Watch 20s</a>
+            </div>
+          </div>
+          <figure class="art" aria-hidden="true"><canvas width="1320" height="1080"></canvas></figure>
+        </section>
+        <section id="try">
+          <div class="tag">01 / Interactive library</div>
+          <h2>Find it once. <span>Use it again.</span></h2>
+          <p>
+            Open Release notes and switch the audience. Both highlighted phrases change. Try another
+            template or write your own.
+          </p>
+          <noscript
+            ><p>
+              Enable JavaScript to fill the samples, or <a href="#download">download the app</a>.
+            </p></noscript
+          >
+          <div class="bar find">
+            <label class="field" for="find">Search templates</label
+            ><input
+              id="find"
+              type="search"
+              maxlength="60"
+              placeholder="Search by name or tag"
+              autocomplete="off"
+              spellcheck="false"
+            />
+          </div>
+          <div class="examples folders" role="group" aria-label="Sample templates">
+            <button data-example="0" data-tag="product writing audience" aria-pressed="true">
+              <i></i>Release notes
+            </button>
+            <button data-example="1" data-tag="engineering python rust" aria-pressed="false">
+              <i></i>Code review
+            </button>
+            <button data-example="2" data-tag="writing localization language" aria-pressed="false">
+              <i></i>Translation
+            </button>
+            <button data-example="3" data-tag="new blank custom" aria-pressed="false">
+              <i></i>My template
+            </button>
+          </div>
+          <p id="none" role="status" hidden>No matches. Clear the search to see all templates.</p>
+          <div class="grid bench" id="editor">
+            <div class="paper stack">
+              <div class="bar">
+                <label for="source"><strong id="active">Release notes</strong></label
+                ><button id="reset">Reset sample</button>
+              </div>
+              <textarea id="source" rows="4" maxlength="1200" spellcheck="false" aria-describedby="help">
+Rewrite these notes for {{audience}} in {{limit}} words. End with one action for {{audience}}.</textarea>
+              <small id="help">Add a field with {{braces}}. Repeat the same name to reuse its value.</small>
+              <div id="fields" class="stack"></div>
+              <div id="choices" class="chips" role="group" aria-label="Quick values"></div>
+            </div>
+            <div class="stack preview">
+              <div class="tag" id="count">2 fields / 3 matches</div>
+              <p id="output" aria-live="polite">
+                Rewrite these notes for customers in 80 words. End with one action for customers.
+              </p>
+              <div class="actions">
+                <button id="copy" class="primary">Copy final text</button
+                ><span id="copied" role="status"></span>
+              </div>
+              <small
+                >This sample fills text in this tab. It makes no AI calls and saves no library. Copying puts
+                the result on your clipboard.</small
+              >
+            </div>
+          </div>
+        </section>
+        <section class="grid" id="library">
+          <div class="stack">
+            <div class="tag">02 / Desktop app</div>
+            <h2>Where was that <span>prompt?</span></h2>
+            <p>
+              Search for a word, open a project folder or pick a favourite. Tags connect prompts for the
+              same task across projects. Drag folders and tags into the order you prefer.
+            </p>
+            <p>
+              Here, changing the audience updates both mentions in Release notes. Save a template with
+              <strong>New Prompt</strong>. The next time you open it, fill in the fields and choose
+              <strong>Copy Final Text</strong>.
+            </p>
+            <div class="actions">
+              <a class="primary button" href="#download">Get the library ↓</a
+              ><a href="#try" id="review-link">Try code review ↑</a>
+            </div>
+          </div>
+          <figure>
+            <a href="media/editor.jpg"
+              ><img
+                class="media"
+                alt="Release notes in the YourPrompts interface. The audience field supplies both highlighted mentions of support staff."
+                src="media/editor.jpg"
+                width="1280"
+                height="800"
+                loading="lazy"
+            /></a>
+            <figcaption>
+              App interface in an isolated browser · <a href="media/editor.jpg">View full size ↗</a>
+            </figcaption>
+          </figure>
+        </section>
+        <section id="download">
+          <div class="tag">03 / Version 1.0.0</div>
+          <h2>Take your templates <span>offline.</span></h2>
+          <p>
+            YourPrompts works with any chat that accepts pasted text. Choose English, French or Russian in
+            the desktop app. Check the build and publisher information below before opening a download.
+          </p>
+          <div class="systems">
+            <article class="paper stack">
+              <div class="tag">Apple silicon / DMG in ZIP</div>
+              <h3>macOS</h3>
+              <p>
+                Unzip and open YourPrompts.dmg. The app bundle declares macOS 10.15 as its minimum. Use a
+                compatible Apple silicon Mac. Signing and notarization have not been verified.
+              </p>
+              <a
+                class="button primary"
+                href="https://github.com/NicolasYusim/YourPrompts/releases/download/v1.0.0/YourPrompts-macOS-arm64.zip"
+                >Download for Mac ↓</a
+              >
+            </article>
+            <article class="paper stack">
+              <div class="tag">x64 / EXE in ZIP</div>
+              <h3>Windows</h3>
+              <p>
+                Unzip to find YourPrompts.exe. The installer contains an x64 app. The installer has no
+                embedded Authenticode signature. Minimum Windows version unconfirmed.
+              </p>
+              <a
+                class="button primary"
+                href="https://github.com/NicolasYusim/YourPrompts/releases/download/v1.0.0/YourPrompts-Windows-x64.zip"
+                >Download for Windows ↓</a
+              >
+            </article>
+            <article class="paper stack">
+              <div class="tag">ARM64 / Single 7z archive</div>
+              <h3>Linux</h3>
+              <p>
+                Extract with 7-Zip. Choose the DEB in your package manager or mark the AppImage as
+                executable in file properties and open it. Distribution requirements and signing status are
+                unconfirmed.
+              </p>
+              <a
+                class="button primary"
+                href="https://github.com/NicolasYusim/YourPrompts/releases/download/v1.0.0/YourPrompts-Linux-arm64.7z"
+                >Download for Linux ↓</a
+              >
+            </article>
+          </div>
+          <p>
+            <a href="https://github.com/NicolasYusim/YourPrompts/releases/tag/v1.0.0">Release notes</a> ·
+            <a href="SHA256SUMS.txt">SHA-256 checksums</a> ·
+            <a href="https://github.com/NicolasYusim/YourPrompts/blob/main/THIRD_PARTY_LICENSES.txt"
+              >Third-party notices</a
+            >
+          </p>
+          <details>
+            <summary>How can I check my download?</summary>
+            <p>
+              Compare the file’s SHA-256 with the <a href="SHA256SUMS.txt">published value</a>. The digest
+              identifies the file. It cannot establish publisher identity. Keep OS protections enabled.
+              Build details come from package inspection. Installation on each OS remains unverified.
+            </p>
+          </details>
+          <details>
+            <summary>Where does my prompt go?</summary>
+            <p>
+              Prepare prompts locally. If you paste text into an external chat, that service handles the
+              text you share. Use fictional values for screenshots and support requests.
+            </p>
+          </details>
+          <details>
+            <summary>Can I redistribute the app?</summary>
+            <p>
+              The notices cover third-party components. No separate public redistribution terms for
+              YourPrompts are listed here. Check with the publisher before redistribution.
+            </p>
+          </details>
+          <div class="actions">
+            <a href="https://github.com/NicolasYusim/YourPrompts/issues">Report an issue ↗</a
+            ><a href="media.html">Films and media kit →</a
+            ><a href="https://nicolasyusim.github.io/AI-Workbench/">Explore AI Workbench ↗</a>
+          </div>
+        </section>
+      </main>
+      <footer>
+        <a class="brand" href="./"><img src="mark.svg" alt="" />YourPrompts</a>
+        <nav aria-label="More">
+          <a href="https://nicolasyusim.github.io/AI-Workbench/">AI Workbench ↗</a
+          ><a href="media.html">Films &amp; media kit</a
+          ><a href="https://github.com/NicolasYusim/YourPrompts">GitHub ↗</a>
+        </nav>
+        <small
+          >Typefaces · <a href="fonts/manrope-OFL.txt">Manrope</a> and
+          <a href="fonts/plex-OFL.txt">IBM Plex Mono</a></small
+        >
+      </footer>
+    </div>
+  </body>
+</html>

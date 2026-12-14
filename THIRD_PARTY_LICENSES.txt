@@ -3,24 +3,13 @@ THIRD PARTY LICENSES
 YourPrompts Application
 ================================================================================
 
-This application uses open source software components. The following is a list
-of these components along with their licenses.
+These notices describe third-party components used by YourPrompts 1.0.
+The component and development-tool entries below are supplied attributions.
+They do not grant a separate licence for the YourPrompts application.
 
-================================================================================
-SUMMARY
-================================================================================
-
-Total Dependencies: 502
-License Distribution:
-  - MIT License: 407 packages
-  - ISC License: 44 packages
-  - BSD-2-Clause: 17 packages
-  - Apache-2.0: 14 packages
-  - BSD-3-Clause: 10 packages
-  - BlueOak-1.0.0: 4 packages
-  - Other permissive licenses: 7 packages
-
-All licenses are permissive and allow commercial use.
+The source dependency lockfile is not distributed here. The release does
+not claim a transitive dependency total or a verified licence breakdown.
+Build-time tools are listed separately from direct application dependencies.
 
 ================================================================================
 DIRECT DEPENDENCIES (Production)
@@ -147,7 +136,7 @@ LICENSE TEXTS
 --------------------------------------------------------------------------------
 MIT LICENSE
 --------------------------------------------------------------------------------
-Used by: React, React DOM, Electron, Vite, Tailwind CSS, and 397 other packages
+Used by: React, React DOM, Electron, Vite, Tailwind CSS
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -170,7 +159,7 @@ SOFTWARE.
 --------------------------------------------------------------------------------
 ISC LICENSE
 --------------------------------------------------------------------------------
-Used by: Lucide React and 43 other packages
+Used by: Lucide React
 
 Permission to use, copy, modify, and/or distribute this software for any
 purpose with or without fee is hereby granted, provided that the above
@@ -187,7 +176,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 --------------------------------------------------------------------------------
 APACHE LICENSE 2.0
 --------------------------------------------------------------------------------
-Used by: TypeScript and 13 other packages
+Used by: TypeScript
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
@@ -204,7 +193,7 @@ limitations under the License.
 --------------------------------------------------------------------------------
 BSD-2-CLAUSE LICENSE
 --------------------------------------------------------------------------------
-Used by: Terser, JavaScript Obfuscator and 15 other packages
+Used by: Terser, JavaScript Obfuscator
 
 Redistribution and use in source and binary forms, with or without
 modification, are permitted provided that the following conditions are met:
@@ -231,7 +220,7 @@ THE POSSIBILITY OF SUCH DAMAGE.
 --------------------------------------------------------------------------------
 BSD-3-CLAUSE LICENSE
 --------------------------------------------------------------------------------
-Used by: 10 packages
+Selected licence text
 
 Redistribution and use in source and binary forms, with or without
 modification, are permitted provided that the following conditions are met:
@@ -260,36 +249,12 @@ ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF
 THE POSSIBILITY OF SUCH DAMAGE.
 
 ================================================================================
-COMPLETE PACKAGE LIST
+SCOPE
 ================================================================================
 
-For a complete list of all 498 dependencies with their individual licenses,
-please run: npx license-checker --summary
+These notices cover components, including development tools. Keep the
+applicable licence texts and notices with the relevant software. Additional
+notices may be included within the application packages.
 
-To view detailed license information for any package:
-  npm view <package-name> license
-
-To generate a full report:
-  npx license-checker > full-licenses.txt
-
-================================================================================
-NOTES
-================================================================================
-
-1. All licenses listed above are permissive open source licenses that allow
-   commercial use, modification, and distribution.
-
-2. This application complies with all license requirements by including this
-   attribution file in the distribution.
-
-3. No copyleft licenses (GPL, LGPL, etc.) are used in this project.
-
-4. For the most up-to-date license information, please refer to the individual
-   package repositories listed above.
-
-5. If you have questions about licensing, please contact the YourPrompts team.
-
-================================================================================
-Generated: February 10, 2026
-YourPrompts Version: 1.0
-================================================================================
+For the build and distribution notes, see the YourPrompts release page.
+https://github.com/NicolasYusim/YourPrompts/releases/tag/v1.0.0
