@@ -29,6 +29,7 @@
     <script defer src="art.js"></script>
     <script defer src="app.js"></script>
     <script defer src="motion.js"></script>
+    <script defer src="player.js"></script>
   </head>
   <body>
     <div class="wrap">
@@ -36,7 +37,7 @@
       <header>
         <a class="brand" href="./"><img src="mark.svg" alt="" />YourPrompts</a>
         <nav aria-label="Main">
-          <a href="#try">Try it</a><a href="#library">Library</a><a href="media.html">Media kit</a
+          <a href="#try">Try it</a><a href="#library">Library</a
           ><a class="button" href="#download">Download ↓</a>
         </nav>
       </header>
@@ -51,7 +52,7 @@
             </p>
             <div class="actions">
               <a class="primary button" href="#try">Try a template ↓</a
-              ><a href="media.html" class="button">▷ Watch 20s</a>
+              ><a id="watch" data-film="launch" href="media/launch.mp4" class="button">▷ Watch 20s</a>
             </div>
           </div>
           <figure class="art" aria-hidden="true"><canvas width="1320" height="1080"></canvas></figure>
@@ -151,7 +152,9 @@ Rewrite these notes for {{audience}} in {{limit}} words. End with one action for
                 loading="lazy"
             /></a>
             <figcaption>
-              App interface in an isolated browser · <a href="media/editor.jpg">View full size ↗</a>
+              App interface in an isolated browser ·
+              <a id="walkthrough" data-film="walkthrough" href="media/walkthrough.mp4">Watch the app</a>
+              · <a href="media/editor.jpg">View full size ↗</a>
             </figcaption>
           </figure>
         </section>
@@ -235,7 +238,6 @@ Rewrite these notes for {{audience}} in {{limit}} words. End with one action for
           </details>
           <div class="actions">
             <a href="https://github.com/NicolasYusim/YourPrompts/issues">Report an issue ↗</a
-            ><a href="media.html">Films and media kit →</a
             ><a href="https://nicolasyusim.github.io/AI-Workbench/">Explore AI Workbench ↗</a>
           </div>
         </section>
@@ -244,7 +246,6 @@ Rewrite these notes for {{audience}} in {{limit}} words. End with one action for
         <a class="brand" href="./"><img src="mark.svg" alt="" />YourPrompts</a>
         <nav aria-label="More">
           <a href="https://nicolasyusim.github.io/AI-Workbench/">AI Workbench ↗</a
-          ><a href="media.html">Films &amp; media kit</a
           ><a href="https://github.com/NicolasYusim/YourPrompts">GitHub ↗</a>
         </nav>
         <small
@@ -253,5 +254,14 @@ Rewrite these notes for {{audience}} in {{limit}} words. End with one action for
         >
       </footer>
     </div>
+    <dialog id="film" aria-labelledby="film-title">
+      <form method="dialog" class="bar">
+        <strong id="film-title">Overview</strong>
+        <button autofocus>Close</button>
+      </form>
+      <video controls playsinline preload="none" aria-labelledby="film-title">
+        <track kind="captions" srclang="en" label="English" />
+      </video>
+    </dialog>
   </body>
 </html>

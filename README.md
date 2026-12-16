@@ -47,7 +47,7 @@ This repository distributes application builds. [Third-party notices](THIRD_PART
 
 ---
 
-[AI Workbench][workbench] · [Films, screenshots and captions][media] · [Download the media kit][kit]
+[AI Workbench][workbench]
 
 [demo]: https://nicolasyusim.github.io/YourPrompts/#try
 [library]: https://nicolasyusim.github.io/YourPrompts/#library
@@ -56,8 +56,6 @@ This repository distributes application builds. [Third-party notices](THIRD_PART
 [mac]: https://github.com/NicolasYusim/YourPrompts/releases/download/v1.0.0/YourPrompts-macOS-arm64.zip
 [win]: https://github.com/NicolasYusim/YourPrompts/releases/download/v1.0.0/YourPrompts-Windows-x64.zip
 [linux]: https://github.com/NicolasYusim/YourPrompts/releases/download/v1.0.0/YourPrompts-Linux-arm64.7z
-[walk]: https://nicolasyusim.github.io/YourPrompts/media.html#walkthrough
-[media]: https://nicolasyusim.github.io/YourPrompts/media.html
-[kit]: https://nicolasyusim.github.io/YourPrompts/media/press.zip
+[walk]: https://nicolasyusim.github.io/YourPrompts/#walkthrough
 [issues]: https://github.com/NicolasYusim/YourPrompts/issues
 [workbench]: https://nicolasyusim.github.io/AI-Workbench/
